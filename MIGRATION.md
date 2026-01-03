@@ -28,7 +28,7 @@ with calls to `importLibrary()`.
 | **Loading Libraries**  | option `libraries` or `loader.importLibrary('maps')` | `importLibrary('maps')`                 |
 | **Legacy Loading**     | `loader.load()`                                      | Removed. Use `importLibrary()` instead. |
 | **API Key Parameters** | `apiKey`                                             | `key`                                   |
-|                        | `version`                                            | `v`                                     |
+|                        | `version`                                            | `version`                               |
 
 ## Typical Use Cases Compared
 
@@ -78,7 +78,7 @@ import { setOptions, importLibrary } from "@googlemaps/js-api-loader";
 
 setOptions({
   key: "YOUR_API_KEY",
-  v: "weekly",
+  version: "weekly",
 });
 
 try {
@@ -106,7 +106,7 @@ import { setOptions, importLibrary } from "@googlemaps/js-api-loader";
 
 setOptions({
   key: "YOUR_API_KEY",
-  v: "weekly",
+  version: "weekly",
 
   // Libraries can still be specified in `setOptions`, but this is only
   // preloading them. You still need to call `importLibrary` to fully load

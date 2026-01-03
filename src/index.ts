@@ -27,7 +27,7 @@ import {
 
 export type APIOptions = {
   key?: string;
-  v?: string;
+  version?: string;
   language?: string;
   region?: string;
   libraries?: string[];

@@ -73,7 +73,7 @@ describe("importLibrary(): basic operation", () => {
   it("should pass options to the bootstrap function", async () => {
     const { setOptions, importLibrary } = await import("./index.js");
 
-    const options = { key: "foo", v: "bar" };
+    const options = { key: "foo", version: "bar" };
 
     setOptions(options);
     await importLibrary("maps");
@@ -114,8 +114,8 @@ describe("importLibrary(): basic operation", () => {
     const { setOptions } = await import("./index.js");
     const { logDevWarning } = await import("./messages.js");
 
-    setOptions({ key: "foo", v: "bar" });
-    setOptions({ key: "a", v: "b" });
+    setOptions({ key: "foo", version: "bar" });
+    setOptions({ key: "a", version: "b" });
 
     expect(logDevWarning).toHaveBeenCalled();
   });
